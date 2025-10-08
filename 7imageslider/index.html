@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Slider</title>
+    <link rel="stylesheet" href="Style.css">
+    <style type="text/css">
+
+    </style>
+</head>
+
+<body>
+   
+    <div class="slide-container">
+        <div class="slides">
+            <img src="https://media.architecturaldigest.com/photos/63079fc7b4858efb76814bd2/16:9/w_4000,h_2250,c_limit/9.%20DeLorean-Alpha-5%20%5BDeLorean%5D.jpg"
+                alt="" class="active">
+            <img src="https://rukminim2.flixcart.com/image/750/900/xif0q/vehicle-pull-along/v/x/x/die-cast-metal-toy-car-124-cyber-truck-model-cars-pullback-toy-original-imagshw6yjhsx8tw.jpeg?q=20&crop=false"
+                alt="">
+            <img src="https://jlr.scene7.com/is/image/jlr/ueber-jaguar_concept_cars_c-x_16-innovative-technologien_C-X75_STUDIO_03"
+                alt="">
+            <img src="https://imgd-ct.aeplcdn.com/1056x660/n/cw/ec/107719/range-rover-exterior-front-view.jpeg?isig=0&q=80"
+                alt="">
+            <img src="https://images.unsplash.com/photo-1449426468159-d96dbf08f19f?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                alt="">
+        </div>
+        <div class="buttons">
+            <span class="next">&#10095;</span>
+            <span class="prev">&#10094;</span>
+        </div>
+        <div class="dotscontainer">
+            <div class="dot active" attr="0" onclick="switchImages(this)"></div>
+            <div class="dot" attr="1" onclick="switchImages(this)"></div>
+            <div class="dot" attr="2" onclick="switchImages(this)"></div>
+            <div class="dot" attr="3" onclick="switchImages(this)"></div>
+            <div class="dot" attr="4" onclick="switchImages(this)"></div>
+        </div>
+    </div>
+
+    <h1>Automatic Image Slider</h1>
+    
+    <script src="Script.js"></script>
+</body>
+
+</html>
